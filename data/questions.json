@@ -1,0 +1,1522 @@
+{
+  "questions": [
+    {
+      "grade": 1,
+      "subject": "Agama",
+      "question": "Sebelum makan, kita sebaiknya ...",
+      "options": [
+        "berdoa",
+        "berlari",
+        "tidur"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 1,
+      "subject": "Agama",
+      "question": "Kepada orang tua kita harus bersikap ...",
+      "options": [
+        "kasar",
+        "sopan",
+        "cuek"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 1,
+      "subject": "Agama",
+      "question": "Ketika diberi hadiah, kita mengucapkan ...",
+      "options": [
+        "maaf",
+        "tolong",
+        "terima kasih"
+      ],
+      "answer": 2
+    },
+    {
+      "grade": 1,
+      "subject": "Pancasila",
+      "question": "Lambang negara Indonesia adalah ...",
+      "options": [
+        "Garuda Pancasila",
+        "Singa",
+        "Harimau"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 1,
+      "subject": "Pancasila",
+      "question": "Jumlah sila dalam Pancasila ada ...",
+      "options": [
+        "3",
+        "5",
+        "7"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 1,
+      "subject": "Pancasila",
+      "question": "Bendera Indonesia berwarna ...",
+      "options": [
+        "merah putih",
+        "biru kuning",
+        "hijau hitam"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 1,
+      "subject": "B. Indonesia",
+      "question": "Huruf pertama pada kata \"buku\" adalah ...",
+      "options": [
+        "b",
+        "u",
+        "k"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 1,
+      "subject": "B. Indonesia",
+      "question": "Ibu memasak di ...",
+      "options": [
+        "dapur",
+        "kamar mandi",
+        "halaman"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 1,
+      "subject": "B. Indonesia",
+      "question": "Lawan kata \"besar\" adalah ...",
+      "options": [
+        "kecil",
+        "tinggi",
+        "panjang"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 1,
+      "subject": "Matematika",
+      "question": "5 + 3 = ...",
+      "options": [
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 1,
+      "subject": "Matematika",
+      "question": "10 − 4 = ...",
+      "options": [
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 1,
+      "subject": "Matematika",
+      "question": "Bilangan setelah 19 adalah ...",
+      "options": [
+        "18",
+        "20",
+        "21"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 1,
+      "subject": "PJOK",
+      "question": "Sebelum berolahraga, kita melakukan ...",
+      "options": [
+        "pemanasan",
+        "tidur",
+        "makan"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 1,
+      "subject": "PJOK",
+      "question": "Melempar bola menggunakan ...",
+      "options": [
+        "tangan",
+        "kepala",
+        "telinga"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 1,
+      "subject": "PJOK",
+      "question": "Kita harus mencuci tangan sebelum ...",
+      "options": [
+        "makan",
+        "berlari",
+        "menggambar"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 1,
+      "subject": "Seni Budaya",
+      "question": "Merah dicampur kuning menghasilkan warna ...",
+      "options": [
+        "hijau",
+        "jingga",
+        "ungu"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 1,
+      "subject": "Seni Budaya",
+      "question": "Alat musik yang ditiup adalah ...",
+      "options": [
+        "seruling",
+        "gendang",
+        "gitar"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 1,
+      "subject": "Seni Budaya",
+      "question": "Alat untuk menggambar adalah ...",
+      "options": [
+        "pensil",
+        "sendok",
+        "sepatu"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 1,
+      "subject": "B. Inggris",
+      "question": "\"Apple\" artinya ...",
+      "options": [
+        "apel",
+        "jeruk",
+        "pisang"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 1,
+      "subject": "B. Inggris",
+      "question": "\"Red\" artinya ...",
+      "options": [
+        "biru",
+        "merah",
+        "hijau"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 1,
+      "subject": "B. Inggris",
+      "question": "\"Good morning\" diucapkan pada waktu ...",
+      "options": [
+        "pagi",
+        "siang",
+        "malam"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 2,
+      "subject": "Agama",
+      "question": "Membantu ibu membersihkan rumah adalah perbuatan ...",
+      "options": [
+        "baik",
+        "buruk",
+        "malas"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 2,
+      "subject": "Agama",
+      "question": "Jika berbuat salah, kita harus ...",
+      "options": [
+        "diam saja",
+        "minta maaf",
+        "marah"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 2,
+      "subject": "Agama",
+      "question": "Cara bersyukur kepada Tuhan adalah ...",
+      "options": [
+        "mengeluh",
+        "berdoa dan berterima kasih",
+        "marah-marah"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 2,
+      "subject": "Pancasila",
+      "question": "Sila ke-2 berbunyi \"Kemanusiaan yang adil dan ...\"",
+      "options": [
+        "beradab",
+        "bijaksana",
+        "berkuasa"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 2,
+      "subject": "Pancasila",
+      "question": "Contoh hidup rukun adalah ...",
+      "options": [
+        "bertengkar",
+        "bermain bersama teman yang berbeda",
+        "mengejek"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 2,
+      "subject": "Pancasila",
+      "question": "Aturan di sekolah harus ...",
+      "options": [
+        "dilanggar",
+        "ditaati",
+        "diabaikan"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 2,
+      "subject": "B. Indonesia",
+      "question": "Kalimat yang benar adalah ...",
+      "options": [
+        "Ani membaca buku",
+        "Buku Ani membaca",
+        "Membaca buku Ani"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 2,
+      "subject": "B. Indonesia",
+      "question": "Persamaan kata \"cantik\" adalah ...",
+      "options": [
+        "indah",
+        "jelek",
+        "besar"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 2,
+      "subject": "B. Indonesia",
+      "question": "Tanda baca di akhir kalimat tanya adalah ...",
+      "options": [
+        ".",
+        "?",
+        "!"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 2,
+      "subject": "Matematika",
+      "question": "25 + 17 = ...",
+      "options": [
+        "32",
+        "42",
+        "52"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 2,
+      "subject": "Matematika",
+      "question": "50 − 23 = ...",
+      "options": [
+        "27",
+        "33",
+        "37"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 2,
+      "subject": "Matematika",
+      "question": "4 × 3 = ...",
+      "options": [
+        "7",
+        "12",
+        "16"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 2,
+      "subject": "PJOK",
+      "question": "Gerakan melompat menggunakan ...",
+      "options": [
+        "kedua kaki",
+        "kepala",
+        "perut"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 2,
+      "subject": "PJOK",
+      "question": "Olahraga yang bolanya ditendang adalah ...",
+      "options": [
+        "sepak bola",
+        "renang",
+        "catur"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 2,
+      "subject": "PJOK",
+      "question": "Kita sebaiknya mandi ...",
+      "options": [
+        "1 minggu sekali",
+        "2 kali sehari",
+        "1 bulan sekali"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 2,
+      "subject": "Seni Budaya",
+      "question": "Tari Kecak berasal dari ...",
+      "options": [
+        "Bali",
+        "Papua",
+        "Aceh"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 2,
+      "subject": "Seni Budaya",
+      "question": "Angklung terbuat dari ...",
+      "options": [
+        "besi",
+        "bambu",
+        "plastik"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 2,
+      "subject": "Seni Budaya",
+      "question": "Garis yang mendatar ke samping disebut garis ...",
+      "options": [
+        "vertikal",
+        "horizontal",
+        "lengkung"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 2,
+      "subject": "B. Inggris",
+      "question": "\"Cat\" artinya ...",
+      "options": [
+        "anjing",
+        "kucing",
+        "burung"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 2,
+      "subject": "B. Inggris",
+      "question": "Jawaban \"How are you?\" adalah ...",
+      "options": [
+        "I'm fine, thank you",
+        "My name is Budi",
+        "Good night"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 2,
+      "subject": "B. Inggris",
+      "question": "Angka 7 dalam bahasa Inggris adalah ...",
+      "options": [
+        "six",
+        "seven",
+        "eight"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 3,
+      "subject": "Agama",
+      "question": "Contoh sikap jujur adalah ...",
+      "options": [
+        "mencontek",
+        "mengembalikan barang yang ditemukan",
+        "berbohong"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 3,
+      "subject": "Agama",
+      "question": "Cara menghormati guru adalah ...",
+      "options": [
+        "mendengarkan penjelasannya",
+        "berbicara sendiri",
+        "meninggalkan kelas"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 3,
+      "subject": "Agama",
+      "question": "Contoh toleransi adalah ...",
+      "options": [
+        "mengejek teman",
+        "menghargai teman yang berbeda keyakinan",
+        "menjauhi teman"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 3,
+      "subject": "Pancasila",
+      "question": "Lambang sila ke-3 adalah ...",
+      "options": [
+        "bintang",
+        "rantai",
+        "pohon beringin"
+      ],
+      "answer": 2
+    },
+    {
+      "grade": 3,
+      "subject": "Pancasila",
+      "question": "Semboyan negara Indonesia adalah ...",
+      "options": [
+        "Bhinneka Tunggal Ika",
+        "Tut Wuri Handayani",
+        "Merdeka atau Mati"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 3,
+      "subject": "Pancasila",
+      "question": "Salah satu hak anak adalah ...",
+      "options": [
+        "bekerja",
+        "mendapat pendidikan",
+        "berkelahi"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 3,
+      "subject": "B. Indonesia",
+      "question": "Kata benda adalah ...",
+      "options": [
+        "meja",
+        "berlari",
+        "cantik"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 3,
+      "subject": "B. Indonesia",
+      "question": "Lawan kata \"rajin\" adalah ...",
+      "options": [
+        "pintar",
+        "malas",
+        "kuat"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 3,
+      "subject": "B. Indonesia",
+      "question": "Ide pokok paragraf biasanya terdapat pada ...",
+      "options": [
+        "kalimat utama",
+        "judul saja",
+        "halaman sampul"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 3,
+      "subject": "Matematika",
+      "question": "245 + 138 = ...",
+      "options": [
+        "373",
+        "383",
+        "393"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 3,
+      "subject": "Matematika",
+      "question": "6 × 7 = ...",
+      "options": [
+        "36",
+        "42",
+        "48"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 3,
+      "subject": "Matematika",
+      "question": "36 : 4 = ...",
+      "options": [
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": 2
+    },
+    {
+      "grade": 3,
+      "subject": "PJOK",
+      "question": "Lari jarak pendek disebut ...",
+      "options": [
+        "maraton",
+        "sprint",
+        "estafet"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 3,
+      "subject": "PJOK",
+      "question": "Jumlah pemain bola voli dalam satu tim di lapangan adalah ...",
+      "options": [
+        "4",
+        "6",
+        "11"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 3,
+      "subject": "PJOK",
+      "question": "Latihan rutin membuat tubuh menjadi ...",
+      "options": [
+        "lemah",
+        "bugar",
+        "mudah sakit"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 3,
+      "subject": "Seni Budaya",
+      "question": "Warna primer adalah ...",
+      "options": [
+        "merah, kuning, biru",
+        "hijau, ungu, jingga",
+        "hitam, putih, abu-abu"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 3,
+      "subject": "Seni Budaya",
+      "question": "Tari Saman berasal dari ...",
+      "options": [
+        "Aceh",
+        "Bali",
+        "Maluku"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 3,
+      "subject": "Seni Budaya",
+      "question": "Tangga nada dimulai dari nada ...",
+      "options": [
+        "do",
+        "si",
+        "fa"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 3,
+      "subject": "B. Inggris",
+      "question": "\"Saya makan nasi\" dalam bahasa Inggris adalah ...",
+      "options": [
+        "I eat rice",
+        "I drink rice",
+        "I read rice"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 3,
+      "subject": "B. Inggris",
+      "question": "Warna pisang matang adalah ...",
+      "options": [
+        "blue",
+        "yellow",
+        "black"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 3,
+      "subject": "B. Inggris",
+      "question": "Hari setelah Monday adalah ...",
+      "options": [
+        "Sunday",
+        "Tuesday",
+        "Friday"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 3,
+      "subject": "IPAS",
+      "question": "Sumber energi terbesar bagi bumi adalah ...",
+      "options": [
+        "bulan",
+        "Matahari",
+        "angin"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 3,
+      "subject": "IPAS",
+      "question": "Bagian tumbuhan yang menyerap air dari tanah adalah ...",
+      "options": [
+        "daun",
+        "bunga",
+        "akar"
+      ],
+      "answer": 2
+    },
+    {
+      "grade": 3,
+      "subject": "IPAS",
+      "question": "Contoh benda cair adalah ...",
+      "options": [
+        "batu",
+        "air",
+        "udara"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 4,
+      "subject": "Agama",
+      "question": "Contoh sikap disiplin adalah ...",
+      "options": [
+        "datang tepat waktu",
+        "sering terlambat",
+        "menunda tugas"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 4,
+      "subject": "Agama",
+      "question": "Tolong-menolong sebaiknya dilakukan ...",
+      "options": [
+        "dengan ikhlas",
+        "dengan mengharap imbalan",
+        "kalau dipaksa"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 4,
+      "subject": "Agama",
+      "question": "Cara bersyukur atas alam adalah ...",
+      "options": [
+        "membuang sampah sembarangan",
+        "merawat lingkungan",
+        "merusak tanaman"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 4,
+      "subject": "Pancasila",
+      "question": "Lambang sila ke-4 adalah ...",
+      "options": [
+        "kepala banteng",
+        "padi dan kapas",
+        "rantai"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 4,
+      "subject": "Pancasila",
+      "question": "Cara menyelesaikan perbedaan pendapat adalah dengan ...",
+      "options": [
+        "berkelahi",
+        "musyawarah",
+        "memaksakan kehendak"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 4,
+      "subject": "Pancasila",
+      "question": "Salah satu kewajiban siswa adalah ...",
+      "options": [
+        "menaati tata tertib sekolah",
+        "membolos",
+        "mengganggu teman"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 4,
+      "subject": "B. Indonesia",
+      "question": "Kata baku yang benar adalah ...",
+      "options": [
+        "apotek",
+        "apotik",
+        "apoteek"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 4,
+      "subject": "B. Indonesia",
+      "question": "Sinonim kata \"pandai\" adalah ...",
+      "options": [
+        "bodoh",
+        "pintar",
+        "malas"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 4,
+      "subject": "B. Indonesia",
+      "question": "Tanda koma dipakai untuk ...",
+      "options": [
+        "mengakhiri kalimat",
+        "memisahkan pemerincian",
+        "menandai pertanyaan"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 4,
+      "subject": "Matematika",
+      "question": "1/2 + 1/4 = ...",
+      "options": [
+        "2/6",
+        "3/4",
+        "1/6"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 4,
+      "subject": "Matematika",
+      "question": "Keliling persegi dengan sisi 8 cm adalah ... cm",
+      "options": [
+        "16",
+        "32",
+        "64"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 4,
+      "subject": "Matematika",
+      "question": "125 × 4 = ...",
+      "options": [
+        "400",
+        "500",
+        "625"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 4,
+      "subject": "PJOK",
+      "question": "Memantulkan bola basket berulang kali disebut ...",
+      "options": [
+        "dribbling",
+        "shooting",
+        "rebound"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 4,
+      "subject": "PJOK",
+      "question": "Gerakan senam lantai yang menggulingkan badan ke depan adalah ...",
+      "options": [
+        "guling depan",
+        "kayang",
+        "roda"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 4,
+      "subject": "PJOK",
+      "question": "Sumber protein hewani adalah ...",
+      "options": [
+        "nasi",
+        "telur",
+        "bayam"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 4,
+      "subject": "Seni Budaya",
+      "question": "Batik tulis dibuat menggunakan ...",
+      "options": [
+        "canting",
+        "cat semprot",
+        "mesin cetak"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 4,
+      "subject": "Seni Budaya",
+      "question": "Karya seni tiga dimensi adalah ...",
+      "options": [
+        "lukisan",
+        "patung",
+        "foto"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 4,
+      "subject": "Seni Budaya",
+      "question": "Rumah adat Joglo berasal dari ...",
+      "options": [
+        "Jawa Tengah",
+        "Sumatera Barat",
+        "Papua"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 4,
+      "subject": "B. Inggris",
+      "question": "She ... a student.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 4,
+      "subject": "B. Inggris",
+      "question": "\"Perpustakaan\" dalam bahasa Inggris adalah ...",
+      "options": [
+        "library",
+        "kitchen",
+        "garden"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 4,
+      "subject": "B. Inggris",
+      "question": "\"What time is it?\" artinya ...",
+      "options": [
+        "Siapa namamu?",
+        "Pukul berapa sekarang?",
+        "Di mana rumahmu?"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 4,
+      "subject": "IPAS",
+      "question": "Tiga wujud benda adalah ...",
+      "options": [
+        "padat, cair, gas",
+        "besar, kecil, sedang",
+        "panas, dingin, hangat"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 4,
+      "subject": "IPAS",
+      "question": "Hewan pemakan tumbuhan disebut ...",
+      "options": [
+        "karnivora",
+        "herbivora",
+        "omnivora"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 4,
+      "subject": "IPAS",
+      "question": "Gaya yang menarik benda ke bumi disebut ...",
+      "options": [
+        "gaya gravitasi",
+        "gaya gesek",
+        "gaya magnet"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 5,
+      "subject": "Agama",
+      "question": "Contoh tanggung jawab adalah ...",
+      "options": [
+        "mengerjakan PR sendiri",
+        "menyalin PR teman",
+        "melupakan tugas"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 5,
+      "subject": "Agama",
+      "question": "Menghargai perbedaan teman akan menciptakan ...",
+      "options": [
+        "kerukunan",
+        "perpecahan",
+        "permusuhan"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 5,
+      "subject": "Agama",
+      "question": "Orang yang amanah adalah orang yang ...",
+      "options": [
+        "dapat dipercaya",
+        "suka berbohong",
+        "ingkar janji"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 5,
+      "subject": "Pancasila",
+      "question": "Lambang sila ke-5 adalah ...",
+      "options": [
+        "padi dan kapas",
+        "bintang",
+        "pohon beringin"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 5,
+      "subject": "Pancasila",
+      "question": "UUD 1945 disahkan pada tanggal ...",
+      "options": [
+        "17 Agustus 1945",
+        "18 Agustus 1945",
+        "1 Juni 1945"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 5,
+      "subject": "Pancasila",
+      "question": "Contoh gotong royong adalah ...",
+      "options": [
+        "kerja bakti",
+        "bermain gawai sendiri",
+        "tidur siang"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 5,
+      "subject": "B. Indonesia",
+      "question": "Kata \"tulis\" diberi awalan me- menjadi ...",
+      "options": [
+        "menulis",
+        "mentulis",
+        "memtulis"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 5,
+      "subject": "B. Indonesia",
+      "question": "Penulisan \"di\" yang benar adalah ...",
+      "options": [
+        "dirumah",
+        "di rumah",
+        "dii rumah"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 5,
+      "subject": "B. Indonesia",
+      "question": "Bagian awal sebuah cerita yang memperkenalkan tokoh dan latar disebut ...",
+      "options": [
+        "orientasi",
+        "klimaks",
+        "penutup"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 5,
+      "subject": "Matematika",
+      "question": "0,5 + 0,25 = ...",
+      "options": [
+        "0,25",
+        "0,75",
+        "1,00"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 5,
+      "subject": "Matematika",
+      "question": "Volume kubus dengan rusuk 5 cm adalah ... cm³",
+      "options": [
+        "25",
+        "75",
+        "125"
+      ],
+      "answer": 2
+    },
+    {
+      "grade": 5,
+      "subject": "Matematika",
+      "question": "KPK dari 4 dan 6 adalah ...",
+      "options": [
+        "10",
+        "12",
+        "24"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 5,
+      "subject": "PJOK",
+      "question": "Pukulan bola voli dari bawah disebut ...",
+      "options": [
+        "servis atas",
+        "passing bawah",
+        "smash"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 5,
+      "subject": "PJOK",
+      "question": "Denyut nadi dapat dihitung pada ...",
+      "options": [
+        "pergelangan tangan",
+        "rambut",
+        "kuku"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 5,
+      "subject": "PJOK",
+      "question": "Pencak silat adalah bela diri asli dari ...",
+      "options": [
+        "Indonesia",
+        "Jepang",
+        "Korea"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 5,
+      "subject": "Seni Budaya",
+      "question": "Karya yang dibuat dengan menempel berbagai bahan disebut ...",
+      "options": [
+        "kolase",
+        "mozaik batu",
+        "pahat"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 5,
+      "subject": "Seni Budaya",
+      "question": "Tari Pendet berasal dari ...",
+      "options": [
+        "Bali",
+        "Jawa Barat",
+        "Sulawesi"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 5,
+      "subject": "Seni Budaya",
+      "question": "Lagu daerah \"Ampar-Ampar Pisang\" berasal dari ...",
+      "options": [
+        "Kalimantan Selatan",
+        "Papua",
+        "Nusa Tenggara"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 5,
+      "subject": "B. Inggris",
+      "question": "They ... playing football.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 5,
+      "subject": "B. Inggris",
+      "question": "\"Where do you live?\" artinya ...",
+      "options": [
+        "Kamu tinggal di mana?",
+        "Kamu siapa?",
+        "Kamu sedang apa?"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 5,
+      "subject": "B. Inggris",
+      "question": "\"I wake up at five o'clock\" artinya ...",
+      "options": [
+        "Saya tidur jam lima",
+        "Saya bangun jam lima",
+        "Saya makan jam lima"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 5,
+      "subject": "IPAS",
+      "question": "Produsen dalam rantai makanan adalah ...",
+      "options": [
+        "singa",
+        "tumbuhan hijau",
+        "jamur"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 5,
+      "subject": "IPAS",
+      "question": "Fotosintesis membutuhkan ...",
+      "options": [
+        "cahaya matahari",
+        "cahaya lampu saja",
+        "api"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 5,
+      "subject": "IPAS",
+      "question": "Kerajaan Hindu tertua di Indonesia adalah ...",
+      "options": [
+        "Majapahit",
+        "Kutai",
+        "Sriwijaya"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 6,
+      "subject": "Agama",
+      "question": "Menepati janji termasuk akhlak ...",
+      "options": [
+        "terpuji",
+        "tercela",
+        "biasa saja"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 6,
+      "subject": "Agama",
+      "question": "Menjaga persaudaraan dengan umat beragama lain disebut sikap ...",
+      "options": [
+        "toleransi",
+        "egois",
+        "sombong"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 6,
+      "subject": "Agama",
+      "question": "Cara menghormati hari besar keagamaan adalah ...",
+      "options": [
+        "mengganggu pelaksanaannya",
+        "menghargai dan menjaga ketertiban",
+        "mengejek"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 6,
+      "subject": "Pancasila",
+      "question": "Hari Lahir Pancasila diperingati setiap tanggal ...",
+      "options": [
+        "1 Juni",
+        "17 Agustus",
+        "28 Oktober"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 6,
+      "subject": "Pancasila",
+      "question": "Lambang sila ke-1 adalah ...",
+      "options": [
+        "bintang",
+        "rantai",
+        "pohon beringin"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 6,
+      "subject": "Pancasila",
+      "question": "Contoh kewajiban warga negara adalah ...",
+      "options": [
+        "membayar pajak",
+        "membolos",
+        "merusak fasilitas umum"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 6,
+      "subject": "B. Indonesia",
+      "question": "Kalimat \"Tangisnya membanjiri seluruh rumah\" menggunakan majas ...",
+      "options": [
+        "hiperbola",
+        "personifikasi",
+        "metafora"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 6,
+      "subject": "B. Indonesia",
+      "question": "Pantun terdiri atas ... baris dalam satu bait.",
+      "options": [
+        "2",
+        "4",
+        "6"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 6,
+      "subject": "B. Indonesia",
+      "question": "Surat undangan rapat sekolah termasuk surat ...",
+      "options": [
+        "pribadi",
+        "resmi",
+        "iseng"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 6,
+      "subject": "Matematika",
+      "question": "3/4 : 1/2 = ...",
+      "options": [
+        "1/2",
+        "1 1/2",
+        "2"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 6,
+      "subject": "Matematika",
+      "question": "Luas lingkaran dengan jari-jari 7 cm (π = 22/7) adalah ... cm²",
+      "options": [
+        "44",
+        "154",
+        "308"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 6,
+      "subject": "Matematika",
+      "question": "Rata-rata dari 6, 8, dan 10 adalah ...",
+      "options": [
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 6,
+      "subject": "PJOK",
+      "question": "Urutan lompat jauh yang benar adalah ...",
+      "options": [
+        "awalan, tolakan, melayang, mendarat",
+        "mendarat, melayang, tolakan, awalan",
+        "tolakan, awalan, mendarat, melayang"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 6,
+      "subject": "PJOK",
+      "question": "Zat berbahaya yang harus dijauhi adalah ...",
+      "options": [
+        "buah",
+        "narkoba",
+        "susu"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 6,
+      "subject": "PJOK",
+      "question": "Dalam bulu tangkis, satu gim dimenangkan dengan mencapai poin ...",
+      "options": [
+        "11",
+        "21",
+        "31"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 6,
+      "subject": "Seni Budaya",
+      "question": "Alat musik gamelan berasal dari ...",
+      "options": [
+        "Jawa",
+        "Papua",
+        "Aceh"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 6,
+      "subject": "Seni Budaya",
+      "question": "Seni peran yang dipentaskan di atas panggung disebut ...",
+      "options": [
+        "drama",
+        "lukisan",
+        "kolase"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 6,
+      "subject": "Seni Budaya",
+      "question": "Poster berfungsi untuk ...",
+      "options": [
+        "menyampaikan pesan atau ajakan",
+        "membungkus barang",
+        "menghitung angka"
+      ],
+      "answer": 0
+    },
+    {
+      "grade": 6,
+      "subject": "B. Inggris",
+      "question": "I ... my homework yesterday.",
+      "options": [
+        "do",
+        "did",
+        "doing"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 6,
+      "subject": "B. Inggris",
+      "question": "Lawan kata \"beautiful\" adalah ...",
+      "options": [
+        "pretty",
+        "ugly",
+        "nice"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 6,
+      "subject": "B. Inggris",
+      "question": "\"I am going to school\" artinya ...",
+      "options": [
+        "Saya baru pulang sekolah",
+        "Saya sedang pergi ke sekolah",
+        "Saya tidak suka sekolah"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 6,
+      "subject": "IPAS",
+      "question": "Planet yang paling dekat dengan Matahari adalah ...",
+      "options": [
+        "Venus",
+        "Merkurius",
+        "Mars"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 6,
+      "subject": "IPAS",
+      "question": "Organ pernapasan manusia adalah ...",
+      "options": [
+        "jantung",
+        "paru-paru",
+        "lambung"
+      ],
+      "answer": 1
+    },
+    {
+      "grade": 6,
+      "subject": "IPAS",
+      "question": "Proklamasi kemerdekaan Indonesia dibacakan oleh ...",
+      "options": [
+        "Soekarno dan Hatta",
+        "Soedirman",
+        "Kartini"
+      ],
+      "answer": 0
+    }
+  ]
+}

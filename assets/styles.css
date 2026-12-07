@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap');
+:root{--ink:#1B2559;--blue:#1F3A93;--paper:#FBFCFF;--rule:#DCE6FB;--margin:#F29EA3;
+      --marker:#FFD23F;--bad:#C42F3D;--muted:#5B678F;}
+
+/* Kertas bergaris + garis margin merah */
+.stApp{background-color:var(--paper);
+  background-image:linear-gradient(transparent 31px,var(--rule) 32px);
+  background-size:100% 32px;}
+.stApp::before{content:"";position:fixed;top:0;bottom:0;left:calc(50% - 600px);
+  width:2px;background:var(--margin);opacity:.7;pointer-events:none;z-index:0;}
+@media(max-width:1280px){.stApp::before{display:none;}}
+.block-container{max-width:1180px;padding:2rem 2rem 3rem;}
+
+/* Tipografi */
+.stApp,.stApp p,.stApp label,.stApp li,.stApp input,.stApp button,.stApp textarea{
+  font-family:'Nunito',sans-serif;}
+.stApp h1,.stApp h2,.stApp h3{font-family:'Baloo 2',sans-serif;color:var(--blue);
+  letter-spacing:-.01em;}
+
+/* Hero */
+.hero h1{font-size:clamp(2.8rem,7vw,4.6rem);font-weight:800;line-height:1;margin:0;
+  padding:0;color:var(--blue);}
+.hero .marker{width:64px;height:9px;border-radius:5px;background:var(--marker);margin:.5rem 0 .8rem;}
+.hero p{font-size:1.1rem;color:var(--ink);margin:0 0 .5rem;max-width:34rem;}
+
+/* Kartu: garis tinta tebal + bayangan keras kuning */
+.st-key-form_card,[class*="st-key-q_"],.st-key-review_card{
+  background:#fff;border:2px solid var(--ink);border-radius:18px;
+  padding:1.4rem 1.5rem;box-shadow:5px 5px 0 var(--marker);}
+[class*="st-key-q_"]{margin-bottom:.8rem;}
+.st-key-form_card [data-testid="stForm"]{border:0;padding:0;}
+
+/* Tombol utama */
+[data-testid="stBaseButton-primary"],[data-testid="stBaseButton-primaryFormSubmit"]{
+  border:2px solid var(--ink);border-radius:14px;min-height:3rem;font-weight:800;
+  box-shadow:3px 3px 0 var(--marker);transition:transform .12s,box-shadow .12s;}
+[data-testid="stBaseButton-primary"]:hover,[data-testid="stBaseButton-primaryFormSubmit"]:hover{
+  transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--marker);}
+[data-testid="stBaseButton-secondary"]{border:2px solid var(--ink);border-radius:14px;
+  min-height:3rem;font-weight:800;}
+
+/* Timer (menempel di atas saat soal di-scroll) */
+div:has(> .st-key-quizbar){position:sticky;top:3.75rem;z-index:20;
+  background:var(--paper);padding:.4rem 0 .2rem;}
+.timer{display:flex;align-items:center;justify-content:space-between;background:#fff;
+  border:2px solid var(--ink);border-radius:14px;padding:.35rem 1rem;
+  box-shadow:3px 3px 0 var(--marker);}
+.timer span{font-weight:700;color:var(--muted);}
+.timer strong{font:800 1.9rem 'Baloo 2',sans-serif;color:var(--blue);
+  font-variant-numeric:tabular-nums;}
+.timer.low{background:#FFECEE;border-color:var(--bad);}
+.timer.low strong{color:var(--bad);}
+
+/* Soal */
+.qhead{display:flex;gap:.7rem;align-items:flex-start;margin-bottom:.6rem;}
+.qnum{flex:none;width:2rem;height:2rem;border-radius:50%;background:var(--marker);
+  border:2px solid var(--ink);display:grid;place-items:center;
+  font:800 1rem 'Baloo 2',sans-serif;color:var(--ink);}
+.qtext{font-size:1.1rem;font-weight:800;color:var(--ink);padding-top:.1rem;}
+[class*="st-key-q_"] div[role="radiogroup"]{display:grid;
+  grid-template-columns:1fr 1fr;gap:.5rem;}
+[class*="st-key-q_"] label[data-baseweb="radio"]{border:2px solid var(--rule);
+  border-radius:12px;padding:.55rem .8rem;margin:0;background:#fff;cursor:pointer;}
+[class*="st-key-q_"] label[data-baseweb="radio"]:has(input:checked){
+  border-color:var(--blue);background:#EAF0FF;}
+@media(max-width:700px){[class*="st-key-q_"] div[role="radiogroup"]{grid-template-columns:1fr;}}
+
+/* Bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+.bento.two{grid-template-columns:repeat(2,1fr);}
+.tile{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:.9rem 1.1rem;
+  color:var(--ink);}
+.tile small{display:block;color:var(--muted);font-weight:700;}
+.tile b{display:block;font:800 1.9rem/1.15 'Baloo 2',sans-serif;color:var(--blue);}
+.tile b.sm{font-size:1.2rem;padding-top:.35rem;}
+.tile.full{grid-column:1/-1;}
+.tile.score{grid-column:span 2;grid-row:span 2;color:#fff;border-radius:20px;
+  box-shadow:5px 5px 0 var(--marker);display:flex;flex-direction:column;
+  justify-content:center;align-items:flex-start;}
+.tile.score .stars{font-size:1.6rem;letter-spacing:.15em;color:var(--marker);}
+.tile.score .big{font:800 clamp(4.5rem,10vw,7rem)/1 'Baloo 2',sans-serif;}
+.tile.msg{font-weight:700;font-size:1.05rem;background:#FFF8D6;}
+.howto ol{margin:.3rem 0 0;padding-left:1.2rem;}
+.howto li{margin:.2rem 0;}
+@media(max-width:700px){.bento{grid-template-columns:repeat(2,1fr);}
+  .tile.score{grid-row:auto;}}
+
+/* Podium */
+.podium{display:flex;align-items:flex-end;justify-content:center;gap:10px;
+  margin:.5rem auto 1.2rem;max-width:640px;}
+.pod{flex:1;text-align:center;min-width:0;}
+.pn{font:800 1.15rem 'Baloo 2',sans-serif;color:var(--ink);overflow:hidden;
+  text-overflow:ellipsis;white-space:nowrap;}
+.ps{font-size:.85rem;color:var(--muted);margin-bottom:.35rem;}
+.ps b{font-size:1.1rem;color:var(--blue);}
+.pb{border:2px solid var(--ink);border-bottom:0;border-radius:14px 14px 0 0;
+  display:grid;place-items:center;font:800 2.4rem 'Baloo 2',sans-serif;color:var(--ink);}
+.p1 .pb{height:140px;background:var(--marker);}
+.p2 .pb{height:100px;background:#DCE3F5;}
+.p3 .pb{height:72px;background:#F2B58A;}
+
+/* Chip mata pelajaran */
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{display:inline-flex;align-items:center;gap:8px;background:#fff;
+  border:2px solid var(--ink);border-radius:999px;padding:.3rem .9rem;font-weight:700;}
+.chip i{width:.8rem;height:.8rem;border-radius:50%;display:inline-block;}
+
+@media(prefers-reduced-motion:reduce){*{transition:none !important;}}

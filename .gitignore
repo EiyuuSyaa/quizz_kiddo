@@ -1,0 +1,36 @@
+# Virtual environment (jangan pernah ikut dibagikan)
+.venv/
+venv/
+env/
+
+# Cache & hasil kompilasi Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Rahasia lokal (jangan pernah ikut dibagikan)
+.streamlit/secrets.toml
+.env
+.env.local
+credentials.toml
+
+# Data hasil siswa (dibuat otomatis saat aplikasi jalan)
+data/results.json
+data/*.tmp
+
+# File sementara & log
+*.tmp
+*.log
+
+# Editor & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arsip hasil build
+*.zip
